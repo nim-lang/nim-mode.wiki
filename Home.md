@@ -16,3 +16,11 @@ So, you can remove below configuration if you have:
 Also `nimsuggest-mode` was newly added. So if you were already using
 nim-mode, please take a look nimsuggest's installing section to
 activate `nimsuggest-mode`.
+
+## auto-indent mode
+If you use `auto-indent-mode, you need to add nim-mode to the list of
+`auto-indent-multiple-indent-modes`, but this may or may not work for what you intent
+because nim's indentation has semantic meaning and auto-indenting may break the semantics:
+```elisp
+(add-to-list 'auto-indent-multiple-indent-modes 'nim-mode)
+```
